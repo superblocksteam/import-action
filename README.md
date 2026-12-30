@@ -8,20 +8,20 @@ See the [Source Control documentation](https://docs.superblocks.com/development-
 
 <!-- AUTO-DOC-DESCRIPTION:START - Do not remove or modify this section -->
 
-Push Applications, Workflows, and Scheduled Jobs to Superblocks
+Push Applications, Workflows, and Scheduled Jobs to Prod AI
 
 <!-- AUTO-DOC-DESCRIPTION:END -->
 
 ## Usage
 
 ```yaml
-name: Sync Applications, Workflows, and Scheduled Jobs changes to Superblocks
+name: Sync Applications, Workflows, and Scheduled Jobs changes to Prod AI
 on: [push]
 
 jobs:
   superblocks-push:
     runs-on: ubuntu-latest
-    name: Push to Superblocks
+    name: Push to Prod AI
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -58,12 +58,12 @@ If your organization uses Prod AI EU, set the `domain` to `eu.superblocks.com` i
 
 <!-- AUTO-DOC-INPUT:START - Do not remove or modify this section -->
 
-| INPUT  |  TYPE  | REQUIRED |         DEFAULT         |                                                                 DESCRIPTION                                                                  |
-|--------|--------|----------|-------------------------|----------------------------------------------------------------------------------------------------------------------------------------------|
-| domain | string |  false   | `"app.superblocks.com"` |                                              The Superblocks domain where resources are hosted                                               |
-|  path  | string |  false   |          `"."`          | The relative path from repo root to the Superblocks root directory. This is where the ~.superblocks/superblocks.json config file is located. |
-|  sha   | string |  false   |        `"HEAD"`         |                                                          Commit to push changes for                                                          |
-| token  | string |   true   |                         |                                                     The Superblocks access token to use                                                      |
+| INPUT  |  TYPE  | REQUIRED |         DEFAULT         |                                                               DESCRIPTION                                                                |
+|--------|--------|----------|-------------------------|------------------------------------------------------------------------------------------------------------------------------------------|
+| domain | string |  false   | `"app.superblocks.com"` |                                              The Prod AI domain where resources are hosted                                               |
+|  path  | string |  false   |          `"."`          | The relative path from repo root to the Prod AI root directory. This is where the ~.superblocks/superblocks.json config file is located. |
+|  sha   | string |  false   |        `"HEAD"`         |                                                        Commit to push changes for                                                        |
+| token  | string |   true   |                         |                                                     The Prod AI access token to use                                                      |
 
 <!-- AUTO-DOC-INPUT:END -->
 
